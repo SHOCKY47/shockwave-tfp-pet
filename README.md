@@ -53,14 +53,21 @@
 2. 解压得到包含 `pet.json` 和 `spritesheet.png` 的文件夹（或放到 `~/.codex/pets/`）。
 3. 在 Orca 底栏点击宠物菜单 → **`导入 .codex-pet 包...`（Import `.codex-pet` bundle…）** → 选中解压后的文件夹即可。
 
-### 方式 B：Codex Desktop / `codex-pets.net`（标准 v2 `1536×2288` WebP）
+### 方式 B：Codex Desktop / `codex-pets.net`（即装即用 · 标准 v2 `1536×2288` WebP）
 
-本仓库 `pets/codex-v2/` 目录已直接内置 3 款材质的标准 v2 精灵包（`1536×2288`，`spriteVersionNumber: 2`，含 16 方向 360° 眼球追踪）：
+已为 Codex Desktop 用户做好 **即装即用** 的标准 v2 精灵包（`1536×2288` 无损 WebP，`spriteVersionNumber: 2`，支持 16 方向 360° 眼球追踪，无需任何编译环境）：
 
+**macOS / Linux 一键安装全部 3 款材质：**
 ```bash
-# 复制任意一款到 Codex Desktop 宠物目录
-cp -r pets/codex-v2/shockwave-tfp-06-deep-indigo ~/.codex/pets/
+curl -fsSL https://raw.githubusercontent.com/SHOCKY47/shockwave-tfp-pet/main/install-codex.sh | bash
 ```
+
+**Windows (PowerShell) 一键安装全部 3 款材质：**
+```powershell
+irm https://raw.githubusercontent.com/SHOCKY47/shockwave-tfp-pet/main/install-codex.ps1 | iex
+```
+
+**或手动安装：** 前往 [**Releases (`v3.6.0`)**](https://github.com/SHOCKY47/shockwave-tfp-pet/releases/tag/v3.6.0) 下载任意一款 `shockwave-tfp-0x-*.codex-pet`，解压放入 `~/.codex/pets/` 后刷新 Codex 宠物列表即可启用；也可直接复制本仓库 `pets/codex-v2/` 目录下的文件夹。
 
 ---
 
