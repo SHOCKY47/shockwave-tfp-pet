@@ -67,6 +67,11 @@ curl -fsSL https://raw.githubusercontent.com/SHOCKY47/shockwave-tfp-pet/main/ins
 irm https://raw.githubusercontent.com/SHOCKY47/shockwave-tfp-pet/main/install-codex.ps1 | iex
 ```
 
+**或从社区网站一键预览与下载（`codex-pets.net`）：**
+- **06 深靛蓝 (`Deep Indigo`)**：https://codex-pets.net/#/pets/shockwave-tfp-06-deep-indigo
+- **05 深海军蓝 (`Deep Navy`)**：https://codex-pets.net/#/pets/shockwave-tfp-05-deep-navy
+- **04 旧化金属 (`Worn Metal`)**：https://codex-pets.net/#/pets/shockwave-tfp-04-worn-metal
+
 **或手动安装：** 前往 [**Releases (`v3.6.0`)**](https://github.com/SHOCKY47/shockwave-tfp-pet/releases/tag/v3.6.0) 下载任意一款 `shockwave-tfp-0x-*.codex-pet`，解压放入 `~/.codex/pets/` 后刷新 Codex 宠物列表即可启用；也可直接复制本仓库 `pets/codex-v2/` 目录下的文件夹。
 
 ---
